@@ -1,0 +1,76 @@
+{
+  "id": "fr_listen_l1_sncf_gate_ilr1_20261217_172416_5d48",
+  "ilr_level": 1,
+  "orientation": "You will hear an announcement at a French train station.",
+  "topic": "Train delay and platform change",
+  "audio_filename": "fr_listen_l1_sncf_gate_ilr1_20261217_172416_5d48.mp3",
+  "turns": [
+    {
+      "speaker": "female",
+      "text": "Mesdames et messieurs, votre attention s'il vous plaît. Le train régional à destination de Dijon, prévu à quatorze heures dix, a quinze minutes de retard. Le départ est maintenant à quatorze heures vingt-cinq. Attention, il y a aussi un changement de quai. Ce train ne partira pas de la voie deux, mais de la voie cinq. Merci de votre compréhension et bon voyage."
+    }
+  ],
+  "transcript_russian": "Female: Mesdames et messieurs, votre attention s'il vous plaît. Le train régional à destination de Dijon, prévu à quatorze heures dix, a quinze minutes de retard. Le départ est maintenant à quatorze heures vingt-cinq. Attention, il y a aussi un changement de quai. Ce train ne partira pas de la voie deux, mais de la voie cinq. Merci de votre compréhension et bon voyage.",
+  "questions": [
+    {
+      "question_text": "According to the announcement, what is the new departure time for the train to Dijon?",
+      "options": {
+        "A": "The train will depart on time at 2:10 PM.",
+        "B": "The train will depart five minutes late at 2:15 PM.",
+        "C": "The train will depart fifteen minutes late at 2:25 PM.",
+        "D": "The train will depart twenty-five minutes late at 2:35 PM."
+      },
+      "correct_answer": "C",
+      "justifications": {
+        "A": "Incorrect because 2:10 PM was the originally scheduled departure time before the delay was announced.",
+        "B": "Incorrect because the speaker announces a fifteen-minute delay rather than a five-minute delay.",
+        "C": "Correct because the speaker states the train has a fifteen-minute delay and now leaves at 2:25 PM.",
+        "D": "Incorrect because the train is delayed by fifteen minutes, not twenty-five minutes, and leaves at 2:25 PM."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 29.64,
+    "total_tokens": 9002,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 11.56,
+        "prompt_tokens": 746,
+        "output_tokens": 151,
+        "thought_tokens": 2293,
+        "total_tokens": 3190
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 15.12,
+        "prompt_tokens": 1009,
+        "output_tokens": 217,
+        "thought_tokens": 2995,
+        "total_tokens": 4221
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 2.97,
+        "prompt_tokens": 1080,
+        "output_tokens": 33,
+        "thought_tokens": 478,
+        "total_tokens": 1591
+      }
+    ]
+  }
+}

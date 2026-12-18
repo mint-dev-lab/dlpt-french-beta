@@ -1,0 +1,100 @@
+{
+  "id": "fr_listen_l4_idf_traffic_ilr2_20261217_172728_4335",
+  "ilr_level": 2,
+  "orientation": "You will hear a morning radio weather and traffic report for the Île-de-France region.",
+  "topic": "Île-de-France Morning Weather and Traffic Update",
+  "audio_filename": "fr_listen_l4_idf_traffic_ilr2_20261217_172728_4335.mp3",
+  "turns": [
+    {
+      "speaker": "female",
+      "text": "Bonjour à tous, il est sept heures trente et voici votre point météo et circulation pour l'Île-de-France. Ce matin, de fortes pluies touchent toute la région parisienne, avec des rafales de vent atteignant soixante kilomètres à l'heure. Météo-France prévoit une amélioration progressive seulement en fin d'après-midi."
+    },
+    {
+      "speaker": "female",
+      "text": "Ces intempéries rendent les routes très glissantes et ralentissent fortement le trafic. Sur l'autoroute A6 en direction de Paris, on compte déjà douze kilomètres de bouchons à cause d'un accident près d'Évry. La chaussée inondée provoque également d'importants ralentissements sur l'A86 entre Nanterre et Créteil."
+    },
+    {
+      "speaker": "female",
+      "text": "Dans les transports en commun, la situation est aussi difficile sur le RER B. En raison d'une panne électrique liée aux orages, les trains circulent avec vingt minutes de retard entre la gare du Nord et l'aéroport Charles-de-Gaulle. Les autorités conseillent aux voyageurs de privilégier le télétravail ou de prévoir plus de temps pour leurs déplacements."
+    }
+  ],
+  "transcript_russian": "Female: Bonjour à tous, il est sept heures trente et voici votre point météo et circulation pour l'Île-de-France. Ce matin, de fortes pluies touchent toute la région parisienne, avec des rafales de vent atteignant soixante kilomètres à l'heure. Météo-France prévoit une amélioration progressive seulement en fin d'après-midi.\nFemale: Ces intempéries rendent les routes très glissantes et ralentissent fortement le trafic. Sur l'autoroute A6 en direction de Paris, on compte déjà douze kilomètres de bouchons à cause d'un accident près d'Évry. La chaussée inondée provoque également d'importants ralentissements sur l'A86 entre Nanterre et Créteil.\nFemale: Dans les transports en commun, la situation est aussi difficile sur le RER B. En raison d'une panne électrique liée aux orages, les trains circulent avec vingt minutes de retard entre la gare du Nord et l'aéroport Charles-de-Gaulle. Les autorités conseillent aux voyageurs de privilégier le télétravail ou de prévoir plus de temps pour leurs déplacements.",
+  "questions": [
+    {
+      "question_text": "According to the report, what is causing the traffic jam on the A6 highway?",
+      "options": {
+        "A": "A flooded roadway reported between Nanterre and Créteil",
+        "B": "An accident that took place near Évry",
+        "C": "A power outage linked to the storms",
+        "D": "Wind gusts reaching sixty kilometers per hour"
+      },
+      "correct_answer": "B",
+      "justifications": {
+        "A": "Incorrect. A flooded roadway is causing slowdowns on the A86 between Nanterre and Créteil, not on the A6.",
+        "B": "Correct. The speaker explicitly states that there are twelve kilometers of traffic jams on the A6 toward Paris because of an accident near Évry.",
+        "C": "Incorrect. A storm-related power outage is affecting the RER B train line, not the A6 highway.",
+        "D": "Incorrect. Sixty-kilometer-per-hour wind gusts are mentioned in the general weather forecast, not as the specific cause of the A6 traffic jam."
+      }
+    },
+    {
+      "question_text": "What does the announcer say about the situation on the RER B train line?",
+      "options": {
+        "A": "Train service is expected to resume only late this afternoon.",
+        "B": "Authorities recommend avoiding all trips toward Charles-de-Gaulle Airport today.",
+        "C": "Flooded tracks are slowing down trains between Nanterre and Créteil.",
+        "D": "Trains are running twenty minutes late due to a power outage."
+      },
+      "correct_answer": "D",
+      "justifications": {
+        "A": "Incorrect. Late afternoon is when Météo-France forecasts gradual weather improvement, and train service is delayed rather than completely suspended.",
+        "B": "Incorrect. Authorities advise travelers to work from home if possible or allow extra travel time, not to avoid all trips to the airport.",
+        "C": "Incorrect. Flooded roadways are mentioned for the A86 highway between Nanterre and Créteil, whereas the RER B is affected between Gare du Nord and Charles-de-Gaulle Airport.",
+        "D": "Correct. The report states that RER B trains are running twenty minutes late because of a storm-related power outage."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 2.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 29.77,
+    "total_tokens": 10042,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 11.43,
+        "prompt_tokens": 768,
+        "output_tokens": 336,
+        "thought_tokens": 2158,
+        "total_tokens": 3262
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 14.64,
+        "prompt_tokens": 1195,
+        "output_tokens": 469,
+        "thought_tokens": 2838,
+        "total_tokens": 4502
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 3.7,
+        "prompt_tokens": 1536,
+        "output_tokens": 33,
+        "thought_tokens": 709,
+        "total_tokens": 2278
+      }
+    ]
+  }
+}

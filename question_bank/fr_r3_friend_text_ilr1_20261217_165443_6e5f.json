@@ -1,0 +1,69 @@
+{
+  "id": "fr_r3_friend_text_ilr1_20261217_165443_6e5f",
+  "ilr_level": 1,
+  "orientation": "From a text message to a friend",
+  "topic": "Weekend meetup plans",
+  "passage_russian": "Salut Thomas ! Tu es disponible ce samedi ? Je te propose de nous retrouver à 14h30 au Café Alsacien, juste en face de la Gare de l'Est. Nous pourrons prendre un café et discuter de nos vacances. Dis-moi si l'heure te convient ou si tu préfères dimanche !",
+  "questions": [
+    {
+      "question_text": "Where does the sender propose meeting on Saturday?",
+      "options": {
+        "A": "At a café located directly across from Gare de l'Est",
+        "B": "Inside the main waiting area of Gare de l'Est",
+        "C": "At a quiet restaurant located near Thomas's apartment",
+        "D": "At a travel agency situated inside the train station"
+      },
+      "correct_answer": "A",
+      "justifications": {
+        "A": "Correct. The passage explicitly states that the sender proposes meeting at Café Alsacien, located right across from Gare de l'Est ('au Café Alsacien, juste en face de la Gare de l'Est').",
+        "B": "Incorrect. Gare de l'Est is mentioned only as a landmark opposite the café, not as the meeting spot itself.",
+        "C": "Incorrect. The passage specifies meeting at a café opposite the station, not a restaurant near Thomas's apartment.",
+        "D": "Incorrect. Vacation is mentioned as the topic of discussion, but the passage does not mention a travel agency."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 98.76,
+    "total_tokens": 5098,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 33.63,
+        "prompt_tokens": 365,
+        "output_tokens": 113,
+        "thought_tokens": 1314,
+        "total_tokens": 1792
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 30.82,
+        "prompt_tokens": 484,
+        "output_tokens": 270,
+        "thought_tokens": 1070,
+        "total_tokens": 1824
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 34.3,
+        "prompt_tokens": 742,
+        "output_tokens": 29,
+        "thought_tokens": 711,
+        "total_tokens": 1482
+      }
+    ]
+  }
+}

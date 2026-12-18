@@ -1,0 +1,76 @@
+{
+  "id": "fr_listen_l3_shift_swap_ilr1_20261217_172648_d76d",
+  "ilr_level": 1,
+  "orientation": "You will hear a short phone message from a colleague.",
+  "topic": "Swapping work shifts at a bookstore",
+  "audio_filename": "fr_listen_l3_shift_swap_ilr1_20261217_172648_d76d.mp3",
+  "turns": [
+    {
+      "speaker": "female",
+      "text": "Salut Thomas, c'est Claire de la librairie. J'ai un petit service à te demander pour cette semaine. Est-ce que tu pourrais travailler vendredi après-midi à ma place, de quatorze heures à dix-neuf heures ? J'ai un rendez-vous chez le dentiste. En échange, je peux prendre ton service de samedi matin sans problème. Rappelle-moi ce soir pour me confirmer. Merci beaucoup, à bientôt !"
+    }
+  ],
+  "transcript_russian": "Female: Salut Thomas, c'est Claire de la librairie. J'ai un petit service à te demander pour cette semaine. Est-ce que tu pourrais travailler vendredi après-midi à ma place, de quatorze heures à dix-neuf heures ? J'ai un rendez-vous chez le dentiste. En échange, je peux prendre ton service de samedi matin sans problème. Rappelle-moi ce soir pour me confirmer. Merci beaucoup, à bientôt !",
+  "questions": [
+    {
+      "question_text": "According to the message, why does Claire ask Thomas to work on Friday afternoon?",
+      "options": {
+        "A": "She plans to meet a friend at the train station.",
+        "B": "She needs to take her car to the repair shop.",
+        "C": "She has an appointment with the dentist that afternoon.",
+        "D": "She wants to help a relative move into a house."
+      },
+      "correct_answer": "C",
+      "justifications": {
+        "A": "Incorrect. Claire does not mention meeting a friend or going to a train station.",
+        "B": "Incorrect. Claire makes no mention of her car or a repair shop in the message.",
+        "C": "Correct. Claire explicitly states that she needs someone to cover her Friday afternoon shift because she has a dentist appointment.",
+        "D": "Incorrect. Claire does not mention helping a relative move."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 21.33,
+    "total_tokens": 6485,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 6.95,
+        "prompt_tokens": 744,
+        "output_tokens": 159,
+        "thought_tokens": 1297,
+        "total_tokens": 2200
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 2,
+        "total_attempts": 2,
+        "duration_sec": 11.57,
+        "prompt_tokens": 1016,
+        "output_tokens": 176,
+        "thought_tokens": 1521,
+        "total_tokens": 2713
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 2.8,
+        "prompt_tokens": 1046,
+        "output_tokens": 33,
+        "thought_tokens": 493,
+        "total_tokens": 1572
+      }
+    ]
+  }
+}

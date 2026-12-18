@@ -1,0 +1,85 @@
+{
+  "id": "fr_r4_bordeaux_tram_ilr2_20261217_170422_e213",
+  "ilr_level": 2,
+  "orientation": "From a regional French newspaper article.",
+  "topic": "Urban transit",
+  "passage_russian": "Bordeaux Métropole a inauguré ce matin le prolongement très attendu de la ligne D du tramway. Dès samedi prochain, les usagers pourront emprunter ce nouveau tronçon de cinq kilomètres reliant la station Cantinolle aux portes de Saint-Médard-en-Jalles. Cette mise en service officielle marque l'aboutissement de plus de trois années de travaux d'infrastructure le long de cet axe routier majeur.\n\nCe nouveau tracé comprend quatre stations supplémentaires et dessert désormais directement plusieurs zones résidentielles en pleine expansion ainsi que deux grands établissements scolaires. Grâce à cette nouvelle liaison ferroviaire, le temps de trajet entre le centre historique de Bordeaux et la périphérie nord-ouest sera réduit de quinze minutes aux heures de pointe, évitant ainsi les habituels embouteillages matinaux.\n\nLes responsables de la régie des transports prévoient d'accueillir près de douze mille voyageurs quotidiens sur cette section. Pour inciter les automobilistes à délaisser leur véhicule personnel, un parc relais de quatre cents places de stationnement a également été aménagé à proximité immédiate du nouveau terminus.",
+  "questions": [
+    {
+      "question_text": "According to the passage, what benefit does the new tram extension offer to commuters?",
+      "options": {
+        "A": "It offers free parking facilities for twelve thousand commuters every day.",
+        "B": "It bypasses historical urban centers to eliminate heavy morning road traffic.",
+        "C": "It reduces travel time by fifteen minutes during peak commuting hours.",
+        "D": "It shortens construction timelines for future suburban transit infrastructure projects."
+      },
+      "correct_answer": "C",
+      "justifications": {
+        "A": "Incorrect. The text mentions twelve thousand daily passengers, not twelve thousand free parking spaces.",
+        "B": "Incorrect. The line connects the historical center of Bordeaux with the periphery rather than bypassing it.",
+        "C": "Correct. The text explicitly states that travel time between the historical center and the periphery will be reduced by fifteen minutes during peak hours.",
+        "D": "Incorrect. The passage notes that the project took three years of work, but makes no mention of shortening future construction timelines."
+      }
+    },
+    {
+      "question_text": "What measure was implemented near the new terminus to motivate motorists to use the tramway?",
+      "options": {
+        "A": "Direct shuttle services linking major school campuses to expanding residential zones.",
+        "B": "Special transit fare discounts for suburban commuters traveling during peak hours.",
+        "C": "Dedicated five-kilometer road lanes reserved exclusively for electric personal vehicles.",
+        "D": "A four-hundred-space park-and-ride facility constructed beside the new terminus."
+      },
+      "correct_answer": "D",
+      "justifications": {
+        "A": "Incorrect. The tram line itself directly serves residential zones and schools, but no shuttle service was created.",
+        "B": "Incorrect. The text does not mention any financial incentives or discounted fares for commuters.",
+        "C": "Incorrect. The five-kilometer distance refers to the length of the new tram section, not an electric vehicle lane.",
+        "D": "Correct. The passage states that a 400-space park-and-ride lot was built next to the new terminus to encourage motorists to leave their cars."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 2.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 564.59,
+    "total_tokens": 6588,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-3.8-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 4,
+        "duration_sec": 292.12,
+        "prompt_tokens": 389,
+        "output_tokens": 280,
+        "thought_tokens": 890,
+        "total_tokens": 1559
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 2,
+        "total_attempts": 2,
+        "duration_sec": 125.63,
+        "prompt_tokens": 672,
+        "output_tokens": 509,
+        "thought_tokens": 1872,
+        "total_tokens": 3053
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 3,
+        "total_attempts": 3,
+        "duration_sec": 146.84,
+        "prompt_tokens": 1170,
+        "output_tokens": 21,
+        "thought_tokens": 785,
+        "total_tokens": 1976
+      }
+    ]
+  }
+}

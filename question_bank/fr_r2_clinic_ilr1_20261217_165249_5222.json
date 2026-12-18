@@ -1,0 +1,69 @@
+{
+  "id": "fr_r2_clinic_ilr1_20261217_165249_5222",
+  "ilr_level": 1,
+  "orientation": "A notice from a dental clinic posted online for patients.",
+  "topic": "Medical clinic move and new hours",
+  "passage_russian": "Chers patients, le cabinet dentaire du Docteur Martin déménage. À partir du 15 mai, nous vous accueillerons au 12 rue Alsace-Lorraine à Toulouse. Nos horaires changent également : le cabinet sera désormais ouvert le matin de 8h30 à 12h30, du lundi au vendredi. Pour prendre rendez-vous, contactez notre secrétariat.",
+  "questions": [
+    {
+      "question_text": "According to the notice, what is the clinic's new operating schedule?",
+      "options": {
+        "A": "It will now be open in the evening from Monday to Friday.",
+        "B": "It will now be open in the morning from Monday to Friday.",
+        "C": "It will now be open all day on Saturdays and Sundays.",
+        "D": "It will now be open full days from Tuesday to Saturday."
+      },
+      "correct_answer": "B",
+      "justifications": {
+        "A": "Incorrect. The text specifies morning hours (\"le matin\"), not evening hours.",
+        "B": "Correct. The text states that the clinic will be open in the morning (\"le matin de 8h30 à 12h30\") from Monday to Friday (\"du lundi au vendredi\").",
+        "C": "Incorrect. The text specifies weekday operations (\"du lundi au vendredi\"), not weekend hours.",
+        "D": "Incorrect. The clinic is open Monday through Friday mornings only, not full days from Tuesday to Saturday."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 106.39,
+    "total_tokens": 5166,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 40.47,
+        "prompt_tokens": 361,
+        "output_tokens": 138,
+        "thought_tokens": 1722,
+        "total_tokens": 2221
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 36.02,
+        "prompt_tokens": 507,
+        "output_tokens": 205,
+        "thought_tokens": 1017,
+        "total_tokens": 1729
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 29.9,
+        "prompt_tokens": 760,
+        "output_tokens": 29,
+        "thought_tokens": 427,
+        "total_tokens": 1216
+      }
+    ]
+  }
+}

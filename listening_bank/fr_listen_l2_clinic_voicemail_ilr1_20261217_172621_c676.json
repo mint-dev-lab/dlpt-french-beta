@@ -1,0 +1,76 @@
+{
+  "id": "fr_listen_l2_clinic_voicemail_ilr1_20261217_172621_c676",
+  "ilr_level": 1,
+  "orientation": "You will hear a voicemail message from a medical clinic receptionist.",
+  "topic": "Confirming a medical appointment and required documents",
+  "audio_filename": "fr_listen_l2_clinic_voicemail_ilr1_20261217_172621_c676.mp3",
+  "turns": [
+    {
+      "speaker": "female",
+      "text": "Bonjour Monsieur Martin, c'est Sophie du cabinet médical du docteur Moreau. Je vous appelle pour confirmer votre rendez-vous de jeudi matin à neuf heures trente. N'oubliez pas d'apporter votre carte Vitale, votre pièce d'identité et votre dernière ordonnance. Si vous ne pouvez pas venir, merci de rappeler le cabinet avant mercredi soir. Bonne journée et à jeudi."
+    }
+  ],
+  "transcript_russian": "Female: Bonjour Monsieur Martin, c'est Sophie du cabinet médical du docteur Moreau. Je vous appelle pour confirmer votre rendez-vous de jeudi matin à neuf heures trente. N'oubliez pas d'apporter votre carte Vitale, votre pièce d'identité et votre dernière ordonnance. Si vous ne pouvez pas venir, merci de rappeler le cabinet avant mercredi soir. Bonne journée et à jeudi.",
+  "questions": [
+    {
+      "question_text": "According to the speaker, what should Mr. Martin do if he cannot make his appointment?",
+      "options": {
+        "A": "Send an email to Doctor Moreau on Thursday morning.",
+        "B": "Visit the medical clinic in person tomorrow afternoon.",
+        "C": "Call the medical office back before Wednesday evening.",
+        "D": "Contact his local pharmacy to renew his prescription."
+      },
+      "correct_answer": "C",
+      "justifications": {
+        "A": "Incorrect. The speaker does not ask Mr. Martin to send an email or contact Doctor Moreau on Thursday morning.",
+        "B": "Incorrect. The speaker does not instruct Mr. Martin to go to the clinic tomorrow afternoon.",
+        "C": "Correct. The speaker asks Mr. Martin to call the medical office back before Wednesday evening if he cannot come.",
+        "D": "Incorrect. The speaker tells Mr. Martin to bring his latest prescription to the appointment, not to call a pharmacy."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 20.42,
+    "total_tokens": 6796,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 8.4,
+        "prompt_tokens": 741,
+        "output_tokens": 148,
+        "thought_tokens": 1487,
+        "total_tokens": 2376
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 8.35,
+        "prompt_tokens": 1004,
+        "output_tokens": 191,
+        "thought_tokens": 1519,
+        "total_tokens": 2714
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 3.68,
+        "prompt_tokens": 1049,
+        "output_tokens": 33,
+        "thought_tokens": 624,
+        "total_tokens": 1706
+      }
+    ]
+  }
+}

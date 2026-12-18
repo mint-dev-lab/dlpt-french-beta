@@ -1,0 +1,69 @@
+{
+  "id": "fr_r1_bakery_ilr1_20261217_095415_e587",
+  "ilr_level": 1,
+  "orientation": "From a notice on a bakery door in Lyon",
+  "topic": "Bakery summer schedule",
+  "passage_russian": "Chers clients, votre boulangerie « Le Pain Doré » adapte ses horaires pour le mois d'août. Du 1er au 15 août, nous serons ouverts uniquement le matin, de 7h00 à 13h00. Ensuite, l'établissement sera fermé pour congés annuels du 16 au 23 août. Réouverture le mardi 24 août dès 7h00. Bon été à tous !",
+  "questions": [
+    {
+      "question_text": "What change is happening at the bakery from August 1 to August 15?",
+      "options": {
+        "A": "It will operate exclusively during morning hours.",
+        "B": "It will remain closed for annual holidays.",
+        "C": "It will offer extended service until evening.",
+        "D": "It will suspend all operations on weekends."
+      },
+      "correct_answer": "A",
+      "justifications": {
+        "A": "The text explicitly states that from August 1 to 15, the bakery will be open only in the morning (uniquement le matin, de 7h00 à 13h00).",
+        "B": "The annual holiday closure is scheduled for a different period, specifically from August 16 to 23.",
+        "C": "The text indicates morning-only hours rather than extended evening service.",
+        "D": "There is no mention of a specific weekend suspension, only a general morning schedule for those dates."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 1.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 522.33,
+    "total_tokens": 4505,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 83.46,
+        "prompt_tokens": 357,
+        "output_tokens": 150,
+        "thought_tokens": 1788,
+        "total_tokens": 2295
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-3.5-flash-lite",
+        "attempts_on_model": 1,
+        "total_attempts": 4,
+        "duration_sec": 281.79,
+        "prompt_tokens": 520,
+        "output_tokens": 250,
+        "thought_tokens": 0,
+        "total_tokens": 770
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 2,
+        "total_attempts": 2,
+        "duration_sec": 157.09,
+        "prompt_tokens": 758,
+        "output_tokens": 29,
+        "thought_tokens": 653,
+        "total_tokens": 1440
+      }
+    ]
+  }
+}

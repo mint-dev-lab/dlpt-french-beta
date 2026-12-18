@@ -1,0 +1,108 @@
+{
+  "id": "fr_listen_l5_nantes_ferry_ilr2_20261217_172813_9ff7",
+  "ilr_level": 2,
+  "orientation": "You will hear a short radio interview with a city transit official about a new electric river shuttle in Nantes.",
+  "topic": "New electric river shuttle on the Loire in Nantes",
+  "audio_filename": "fr_listen_l5_nantes_ferry_ilr2_20261217_172813_9ff7.mp3",
+  "turns": [
+    {
+      "speaker": "female",
+      "text": "Bonjour à tous. À Nantes, les habitants peuvent désormais emprunter une nouvelle navette fluviale électrique sur la Loire. Pour en savoir plus, nous recevons Marc Delacroix, responsable des transports publics de la ville. Bonjour monsieur Delacroix. Pourquoi avoir lancé cette ligne maintenant ?"
+    },
+    {
+      "speaker": "male",
+      "text": "Bonjour. Nous voulions réduire la circulation automobile sur les ponts du centre-ville aux heures de pointe. Cette navette relie le quartier de Trentemoult à la gare maritime en seulement huit minutes, contre vingt-cinq minutes en voiture."
+    },
+    {
+      "speaker": "female",
+      "text": "Quelle est la capacité de ce bateau, et est-ce que le service coûte plus cher aux usagers ?"
+    },
+    {
+      "speaker": "male",
+      "text": "Le bateau peut transporter quatre-vingt-dix passagers et dix vélos à chaque traversée. Il fonctionne de six heures à vingt-deux heures, avec un départ toutes les quinze minutes. Et bonne nouvelle, il est accessible avec un ticket de tramway ordinaire."
+    },
+    {
+      "speaker": "female",
+      "text": "Merci beaucoup pour ces précisions, monsieur Delacroix."
+    }
+  ],
+  "transcript_russian": "Female: Bonjour à tous. À Nantes, les habitants peuvent désormais emprunter une nouvelle navette fluviale électrique sur la Loire. Pour en savoir plus, nous recevons Marc Delacroix, responsable des transports publics de la ville. Bonjour monsieur Delacroix. Pourquoi avoir lancé cette ligne maintenant ?\nMale: Bonjour. Nous voulions réduire la circulation automobile sur les ponts du centre-ville aux heures de pointe. Cette navette relie le quartier de Trentemoult à la gare maritime en seulement huit minutes, contre vingt-cinq minutes en voiture.\nFemale: Quelle est la capacité de ce bateau, et est-ce que le service coûte plus cher aux usagers ?\nMale: Le bateau peut transporter quatre-vingt-dix passagers et dix vélos à chaque traversée. Il fonctionne de six heures à vingt-deux heures, avec un départ toutes les quinze minutes. Et bonne nouvelle, il est accessible avec un ticket de tramway ordinaire.\nFemale: Merci beaucoup pour ces précisions, monsieur Delacroix.",
+  "questions": [
+    {
+      "question_text": "According to the transit official, why did the city launch the new river shuttle?",
+      "options": {
+        "A": "To replace older tramway lines running through the city center.",
+        "B": "To reduce automobile traffic on downtown bridges during rush hours.",
+        "C": "To link the maritime station with neighborhoods twenty-five minutes away.",
+        "D": "To allow ninety cyclists to cross the river without paying."
+      },
+      "correct_answer": "B",
+      "justifications": {
+        "A": "Incorrect because the official says riders can use a tramway ticket, not that the shuttle replaces tramway lines.",
+        "B": "Correct because the official explicitly states they wanted to reduce car traffic on downtown bridges during rush hours.",
+        "C": "Incorrect because the shuttle trip takes eight minutes, whereas twenty-five minutes is the travel time by car.",
+        "D": "Incorrect because the boat holds ninety passengers and only ten bicycles, and riders must use a regular tramway ticket."
+      }
+    },
+    {
+      "question_text": "What does the official state about the operation and fare of the shuttle?",
+      "options": {
+        "A": "It runs twenty-four hours daily and requires a special river pass.",
+        "B": "It carries fifteen bicycles per trip and charges a higher fare.",
+        "C": "It operates until midnight and limits ridership to ninety daily commuters.",
+        "D": "It departs every fifteen minutes and accepts standard tramway tickets."
+      },
+      "correct_answer": "D",
+      "justifications": {
+        "A": "Incorrect because the shuttle operates from six in the morning until ten at night and uses an ordinary tramway ticket.",
+        "B": "Incorrect because the shuttle carries ten bicycles per crossing, leaves every fifteen minutes, and does not cost more.",
+        "C": "Incorrect because service ends at ten at night and ninety passengers is the capacity per crossing, not the daily limit.",
+        "D": "Correct because the official mentions departures every fifteen minutes and states that the shuttle is accessible with an ordinary tramway ticket."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 2.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 26.5,
+    "total_tokens": 8741,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 12.46,
+        "prompt_tokens": 773,
+        "output_tokens": 296,
+        "thought_tokens": 2247,
+        "total_tokens": 3316
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 9.74,
+        "prompt_tokens": 1166,
+        "output_tokens": 385,
+        "thought_tokens": 1627,
+        "total_tokens": 3178
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-4-hydrogen",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 4.29,
+        "prompt_tokens": 1462,
+        "output_tokens": 33,
+        "thought_tokens": 752,
+        "total_tokens": 2247
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+.env
+build_french_beta.py
+__pycache__/
+*.pyc
+*_FAILED.json

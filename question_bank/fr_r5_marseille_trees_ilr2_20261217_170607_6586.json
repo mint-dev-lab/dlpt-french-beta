@@ -1,0 +1,85 @@
+{
+  "id": "fr_r5_marseille_trees_ilr2_20261217_170607_6586",
+  "ilr_level": 2,
+  "orientation": "From a French regional news report",
+  "topic": "Urban Heat Reduction in Marseille Schools",
+  "passage_russian": "Face aux vagues de chaleur répétitives qui touchent le sud de la France, la ville de Marseille a lancé cet automne un vaste plan de végétalisation dans ses établissements scolaires. Intitulé « Écoles vertes », ce projet vise à remplacer le bitume des cours de récréation par des espaces naturels ombragés.\n\nD'ici la fin de l'année, plus de trente écoles primaires bénéficieront de l'implantation d'arbres à fort pouvoir rafraîchissant, tels que des platanes et des micocouliers. Les autorités locales ont également prévu l'installation de structures d'ombrage en toile suspendue pour protéger les élèves durant les heures les plus chaudes de la journée.\n\nSelon les mesures effectuées par les services municipaux lors des derniers épisodes caniculaires, les températures au sol dans les cours réaménagées pourraient diminuer de trois à cinq degrés Celsius. Cette initiative, dotée d'un budget de deux millions d'euros, s'inscrit dans une stratégie globale d'adaptation au changement climatique.",
+  "questions": [
+    {
+      "question_text": "What is the main objective of the \"Écoles vertes\" project in Marseille?",
+      "options": {
+        "A": "Installing air-conditioning systems inside primary school classrooms",
+        "B": "Planting cooling trees along major city avenues and parks",
+        "C": "Replacing asphalt schoolyards with shaded natural spaces",
+        "D": "Building covered indoor play areas for summer recreational activities"
+      },
+      "correct_answer": "C",
+      "justifications": {
+        "A": "Incorrect. The text mentions outdoor shading and tree planting in schoolyards, not installing indoor air conditioning.",
+        "B": "Incorrect. The project targets primary school grounds rather than city avenues or public parks.",
+        "C": "Correct. The text explicitly states that the project aims to replace playground asphalt with shaded natural spaces.",
+        "D": "Incorrect. The initiative involves outdoor canvas structures and trees, not constructing indoor facilities."
+      }
+    },
+    {
+      "question_text": "According to municipal measurements, what is the expected result of the schoolyard modifications?",
+      "options": {
+        "A": "A total elimination of summer heatwave risks in schools",
+        "B": "A decrease in ground temperatures by three to five degrees",
+        "C": "A two-million-euro annual reduction in municipal energy expenses",
+        "D": "An extension of outdoor recess periods during high heat hours"
+      },
+      "correct_answer": "B",
+      "justifications": {
+        "A": "Incorrect. The passage mentions mitigating heat impact by lowering ground temperatures, not eliminating all heatwave risks.",
+        "B": "Correct. The text specifies that ground temperatures in redesigned yards could drop by three to five degrees Celsius.",
+        "C": "Incorrect. Two million euros is the total project budget, not an annual energy cost savings figure.",
+        "D": "Incorrect. Canvas shades are installed to protect students during hot hours, but extended recess periods are not mentioned."
+      }
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "estimated_ilr": 2.0,
+    "issues": []
+  },
+  "telemetry": {
+    "total_duration_sec": 89.95,
+    "total_tokens": 6505,
+    "steps": [
+      {
+        "step": "author",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 33.01,
+        "prompt_tokens": 387,
+        "output_tokens": 273,
+        "thought_tokens": 1462,
+        "total_tokens": 2122
+      },
+      {
+        "step": "writer",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 29.59,
+        "prompt_tokens": 660,
+        "output_tokens": 463,
+        "thought_tokens": 1613,
+        "total_tokens": 2736
+      },
+      {
+        "step": "auditor",
+        "model_used": "gemini-3.6-flash",
+        "attempts_on_model": 1,
+        "total_attempts": 1,
+        "duration_sec": 27.34,
+        "prompt_tokens": 1112,
+        "output_tokens": 29,
+        "thought_tokens": 506,
+        "total_tokens": 1647
+      }
+    ]
+  }
+}
